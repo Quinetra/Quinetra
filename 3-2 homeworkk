@@ -1,0 +1,14 @@
+integer participantAge
+integer ticketPrice
+
+Put "Enter participant age: " to output
+
+participantAge = Get next input
+
+if participantAge < 15
+   ticketPrice = 20
+else
+   ticketPrice = 40
+
+Put "The entrance price is $" to output
+Put ticketPrice to output
